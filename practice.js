@@ -284,7 +284,7 @@ displayUser()
 
 
 
-// Recursive function
+// Recursive function code
 
 function countUp(n, target) {
      if (n > target) {
