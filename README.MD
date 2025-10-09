@@ -171,7 +171,7 @@ console.log(namesSort);
 
 ## **Set 3**
 
-## 1. How do you reduce() to get the highest score from an array of students? provide an example.
+## 1. How do you reduce() to get all the highest score from an array of students? provide an example.
 
 The reduce() method can be used to iterate through an array and accumulate a single value. To find the highest score, the accumulator would store the current highest score found, and the callback function would compare it with the current student's score, returning the larger of the two.
 
